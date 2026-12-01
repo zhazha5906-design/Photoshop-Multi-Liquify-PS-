@@ -1,0 +1,13 @@
+{
+  "name": "photoshop-multi-liquify",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Batch-apply one Liquify mesh to multiple Photoshop layers. ExtendScript + Action Manager, no UXP.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node tests/run-tests.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
