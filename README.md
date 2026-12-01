@@ -144,17 +144,6 @@ assets/      流程图
 npm test          # 等价于 node tests/run-tests.js
 ```
 
-测试用一个模拟的 Photoshop DOM / Action Manager 环境跑完整流程，覆盖：
-
-- 静默流程与面板流程；
-- `suspendHistory` 期间历史记录被冻结（这是最容易误判“没生效”的地方）；
-- 跨文档复制图层的“源文档必须最前”限制；
-- 网格调用方式回退（实现里有 7 种备选）；
-- 蒙版目标跳过、像素选区保存还原；
-- 撤回脚本的标记定位与步数兜底。
-
-不需要安装 Photoshop。
-
 ## 许可
 
 [MIT](LICENSE)。欢迎提 issue / PR。
