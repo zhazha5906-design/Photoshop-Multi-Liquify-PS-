@@ -1,4 +1,4 @@
-# Multi-Liquify —— Photoshop 多图层批量液化
+# Multi-Liquify —— Photoshop 多图层批量液化（本脚本制作时使用AI辅助进行，限于笔者没有mac平台环境，无法进行测试，若在使用中出现任何Bug，欢迎反馈）
 
 一次液化，批量套用。
 
@@ -11,6 +11,7 @@
 ## 问题
 
 Photoshop 的液化一次只作用于一个图层。当二十个图层需要同一种变形（整体瘦脸、拉长比例、统一卡通化），只能逐个液化：手抖一下就对不齐，而且每层各留一条历史记录。
+## 注意：如果液化时选择了组、空图层以及存在液化时没有被改动像素的图层，工具会报错，提醒您不要选择此类对象，这是正常的，报错后仍然会正常保留液化结果，不影响功能的使用。
 
 ## 思路
 
@@ -62,8 +63,8 @@ powershell -ExecutionPolicy Bypass -File install\install-windows.ps1
 
 | 脚本 | 建议键 | 作用 |
 |---|---|---|
-| `Multi-Liquify.jsx` | `F5` | 液化并批量套用 |
-| `Multi-Liquify-Undo.jsx` | `F6` | 撤回上一次批量液化 |
+| `Multi-Liquify.jsx` | `alt+ctrl+shify+Z` | 液化并批量套用 |
+| `Multi-Liquify-Undo.jsx` | `无需绑定快捷键，直接使用ctrl+z即可撤回液化` | 撤回上一次批量液化 |
 
 ## 使用
 
